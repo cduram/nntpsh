@@ -1,0 +1,67 @@
+# nntpsh - NNTP C2 Framework Configuration
+# Newsgroup definitions and C2 channel settings
+
+# C2 channel configuration
+c2:
+  newsgroup: "alt.binaries.misc"
+  server_greeting: "200 NNTP Service Ready - posting allowed"
+  server_name: "news.localnet.example"
+
+# Newsgroups served by the fake NNTP server.
+# The C2 group should be listed here so it blends in with legitimate groups.
+newsgroups:
+  - name: "comp.lang.python"
+    description: "The Python programming language"
+    article_count: 1423
+    low_water: 1
+    high_water: 1423
+    posting_allowed: "y"
+
+  - name: "comp.os.linux.misc"
+    description: "Linux OS general discussion"
+    article_count: 892
+    low_water: 1
+    high_water: 892
+    posting_allowed: "y"
+
+  - name: "alt.binaries.misc"
+    description: "Miscellaneous binary postings"
+    article_count: 256
+    low_water: 1
+    high_water: 256
+    posting_allowed: "y"
+
+  - name: "sci.physics"
+    description: "Physical laws, pair annihilation, etc."
+    article_count: 634
+    low_water: 1
+    high_water: 634
+    posting_allowed: "y"
+
+  - name: "rec.arts.movies.current-films"
+    description: "Discussions of current films"
+    article_count: 1087
+    low_water: 1
+    high_water: 1087
+    posting_allowed: "y"
+
+  - name: "misc.jobs.offered"
+    description: "Job postings and employment ads"
+    article_count: 445
+    low_water: 1
+    high_water: 445
+    posting_allowed: "y"
+
+  - name: "comp.security.misc"
+    description: "Security issues of computers and networks"
+    article_count: 318
+    low_water: 1
+    high_water: 318
+    posting_allowed: "y"
+
+  - name: "news.announce.newgroups"
+    description: "Calls for newgroups and results of votes"
+    article_count: 72
+    low_water: 1
+    high_water: 72
+    posting_allowed: "n"

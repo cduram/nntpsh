@@ -1,0 +1,78 @@
+# nntpsh - NNTP C2 Framework Configuration
+# Fake article templates for cover traffic and C2 article header templates
+
+# Fake author addresses used when generating cover articles
+fake_authors:
+  - "John Smith <jsmith@example.com>"
+  - "Alice Chen <achen@university.edu>"
+  - "Bob Martinez <bmartinez@techcorp.net>"
+  - "Sarah Johnson <sjohnson@mail.example.org>"
+  - "Mike O'Brien <mobrien@isp.example.com>"
+  - "David Park <dpark@research.example.edu>"
+  - "Lisa Wong <lwong@webmail.example.net>"
+  - "Tom Richardson <trich@corp.example.com>"
+
+# Fake subject lines for cover articles
+fake_subjects:
+  - "Re: Best practices for error handling"
+  - "ANN: New release v3.2.1 available"
+  - "Help needed: configuration issue on new setup"
+  - "Weekly discussion thread - general topics"
+  - "Re: Performance comparison results posted"
+  - "Question about cross-platform compatibility"
+  - "Summary of last week's meeting notes"
+  - "Re: Interesting article on recent developments"
+  - "SOLVED: Build failure on latest update"
+  - "RFC: Proposal for improved logging format"
+  - "Re: Benchmarks for the new API endpoint"
+  - "Looking for contributors - open source project"
+
+# Fake article bodies for cover traffic
+fake_bodies:
+  - |
+    I've been working on this for a while and I think the solution
+    is to use a different approach entirely. Has anyone tried
+    using the newer API? It seems much more stable.
+
+    Thanks,
+    John
+  - |
+    Thanks for sharing this. I ran some tests and got similar
+    results on my end. The performance improvement is noticeable
+    especially with larger datasets.
+
+    Cheers
+  - |
+    Can confirm this works. I tested it on three different
+    platforms and the behavior is consistent. Will post
+    detailed benchmarks later this week.
+  - |
+    Interesting discussion. I think there are valid points
+    on both sides. We should probably wait for the official
+    release before drawing conclusions.
+  - |
+    I managed to reproduce the issue on my machine. It looks
+    like the problem is related to how the library handles
+    concurrent connections. I'll file a bug report upstream.
+  - |
+    Just updated to the latest version and everything seems
+    to be working fine. The migration guide was helpful.
+    Let me know if anyone runs into issues.
+  - |
+    We've been using this in production for about a month now
+    and haven't had any significant problems. The only thing
+    to watch out for is the memory usage with large payloads.
+
+    -- David
+  - |
+    The documentation could use some improvement but overall
+    the library is solid. I've put together a quick tutorial
+    that I'll post later today if there's interest.
+
+# C2 article header templates
+# Used when the server crafts articles containing C2 commands,
+# and when agents post articles containing command output.
+c2_article:
+  from_template: "sys-notify@binaries.example.net (System Notifier)"
+  subject_prefix: "Binary post"
+  newsgroup: "alt.binaries.misc"
