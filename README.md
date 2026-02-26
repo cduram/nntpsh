@@ -1,6 +1,6 @@
 # nntpsh
 
-A covert command-and-control (C2) framework that operates over the NNTP (Usenet) protocol. C2 traffic is hidden within RFC 977-compliant article bodies using Base64 encoding, making it appear as legitimate newsgroup traffic to network inspection tools.
+A very basic command-and-control (C2) framework that operates over the NNTP (Usenet) protocol. Remember Usenet?? Traffic (commands and responses) are embedded in article bodies using Base64 encoding, making it appear as legitimate newsgroup traffic to network inspection tools.
 
 **For authorized penetration testing and educational use only.**
 
@@ -8,7 +8,7 @@ A covert command-and-control (C2) framework that operates over the NNTP (Usenet)
 
 nntpsh consists of two components:
 
-- **Server** (`nntpsh-server.py`): A fully functional NNTP news server that serves fake newsgroups and articles to legitimate clients while secretly delivering commands to connected agents
+- **Server** (`nntpsh-server.py`): A NNTP news server that serves fake newsgroups and articles to legitimate clients while delivering commands to connected agents
 - **Agent** (`nntpsh-agent.py`): A lightweight client that polls the server for commands, executes them, and posts output back as newsgroup articles
 
 ### How It Works
@@ -190,3 +190,4 @@ This tool is provided for authorized security testing, research, and educational
 ## License
 
 For authorized use only. See individual source files for details.
+
