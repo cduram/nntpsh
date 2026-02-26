@@ -1,15 +1,15 @@
 # nntpsh
 
-A very basic command-and-control (C2) framework that operates over the NNTP (Usenet) protocol. Remember Usenet?? Traffic (commands and responses) are embedded in article bodies using Base64 encoding, making it appear as legitimate newsgroup traffic to network inspection tools. I built this for fun while thinking about protocols that could be used for C2 and blend-in. Obviously most organizations are not going to have NNTP running on their network to blend-in with, so this was just for fun and something for me to test Claude's teeth on with a fresh subscription.
+A very basic command-and-control (C2) framework that operates over the NNTP (Usenet) protocol. Remember Usenet?? Traffic (commands and responses) are embedded in article bodies using Base64 encoding, making it appear as legitimate newsgroup traffic to network inspection tools. I built this for fun while thinking about protocols that could be used for C2 and blend-in. Obviously most organizations are not going to have NNTP running on their network to blend-in with, so this was just for fun and something for me to test Claude's teeth on with a fresh subscription. It's intentionally weak (no crypto), no attempt at EDR evasion, and minimal features.
 
 **For authorized penetration testing and educational use only.**
 
 ## Overview
 
-nntpsh consists of two components:
+nntpsh consists of two main components:
 
 - **Server** (`nntpsh-server.py`): A NNTP news server that serves fake newsgroups and articles to legitimate clients while delivering commands to connected agents
-- **Agent** (`nntpsh-agent.py`): A lightweight client that polls the server for commands, executes them, and posts output back as newsgroup articles
+- **Agent** (`nntpsh-agent.py/nntp-agent.ps1`): A client that polls the server for commands, executes them, and posts output back as newsgroup articles
 
 ### How It Works
 
@@ -190,5 +190,6 @@ This tool is provided for authorized security testing, research, and educational
 ## License
 
 For authorized use only. See individual source files for details.
+
 
 
